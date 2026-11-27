@@ -6,6 +6,7 @@ Code, labels, split definitions and results for the paper:
 
 Corresponding author: Abdul Rauf Bhatti (bhatti_abdulrauf@gcuf.edu.pk), Department of Electrical Engineering and Technology, Government College University Faisalabad, Pakistan.
 
+Download Link to NASA IMS Dataset: https://data.nasa.gov/dataset/ims-bearings/resource/7adad32f-5984-4a38-b1e3-e0dd2e462dc8
 ## Overview
 
 The study evaluates whether class-imbalance treatment improves record-level pre-onset versus post-onset classification of the first NASA IMS run-to-failure bearing experiment once temporal leakage and onset uncertainty are controlled.
